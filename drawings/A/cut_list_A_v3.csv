@@ -1,0 +1,11 @@
+﻿id,name,qty,material,size,operations
+A3-01,Front post,2,"2020 aluminium profile, slot 6, black",L = 572,"2 side holes, tap M5 end A"
+A3-02,Rear post,2,"2020 aluminium profile, slot 6, black",L = 572,"4 side holes, tap M5 end A"
+A3-03,Width beam (front/rear frame),4,"2020 aluminium profile, slot 6, black",L = 445.5,tap M5 end A+B
+"A3-04, A3-05","Radiator beam, lower + Radiator beam, upper",2,"2020 aluminium profile, slot 6, black",L = 445.5,"4 side holes, tap M5 end A+B"
+"A3-06, A3-07","Depth beam (side) + Middle depth beam, left",5,"2020 aluminium profile, slot 6, black",L = 380,cut only
+A3-08,Bottom plate,1,Aluminium sheet 3 mm (suggested EN AW-5754),444 x 378 x 3,55 holes
+A3-09,Left side panel,1,Smoked PMMA 3 mm,418 x 573 x 3,"8 holes, 17 slots"
+A3-10,Right side panel,1,Smoked PMMA 3 mm,418 x 573 x 3,"8 holes, 30 slots"
+A3-11,Top panel (recessed),1,Smoked PMMA 3 mm,444.5 x 379 x 3,10 holes
+A3-12,1U panel with brush opening,1,"19 inch 1U aluminium panel 3 mm, black (bought blank panel)",482.6 x 43.65 x 3,"4 holes, 1 cutouts"
