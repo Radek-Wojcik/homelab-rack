@@ -1,0 +1,13 @@
+﻿id,name,qty,material,size,operations
+C-01,"Post, front left / rear right",2,"2020 aluminium profile, slot 6, black",L = 482.5,"3 side holes, tap M5 end A"
+C-02,"Post, front right",1,"2020 aluminium profile, slot 6, black",L = 482.5,"3 side holes, tap M5 end A"
+C-03,"Post, rear left (2040)",1,"2040 aluminium profile, slot 6, black",L = 482.5,"7 side holes, tap M5 end A"
+"C-04, C-05","Width beam, front frame + Width beam, middle (under PSU)",4,"2020 aluminium profile, slot 6, black",L = 312,tap M5 end A+B
+C-06,"Width beam, rear frame",2,"2020 aluminium profile, slot 6, black",L = 292,"1 side holes, tap M5 end A+B"
+C-07,"Depth beam, bottom and top",4,"2020 aluminium profile, slot 6, black",L = 380,cut only
+C-08,Middle depth beam (side),2,"2020 aluminium profile, slot 6, black",L = 380,"2 side holes, tap M5 end A+B"
+C-09,"Radiator upright, right",1,"2020 aluminium profile, slot 6, black",L = 445.5,"4 side holes, tap M5 end A+B"
+C-10,Bottom plate,1,Aluminium sheet 3 mm (suggested EN AW-5754),310.5 x 378 x 3,31 holes
+C-11,Top panel (recessed),1,Smoked PMMA 3 mm,310.5 x 378 x 3,10 holes
+C-12,Left side panel,1,Smoked PMMA 3 mm,418 x 483.5 x 3,"12 holes, 13 slots"
+C-13,Right side panel,1,Smoked PMMA 3 mm,418 x 483.5 x 3,"8 holes, 47 slots"
