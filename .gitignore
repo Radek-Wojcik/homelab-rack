@@ -5,3 +5,5 @@ desktop.ini
 *.tmp
 *.bak
 *.log
+*.pyc
+__pycache__/
